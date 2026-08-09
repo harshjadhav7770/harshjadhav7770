@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Harsh Jadhav 👋
 
-<!--
-**harshjadhav7770/harshjadhav7770** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Full Stack Web Developer
 
-Here are some ideas to get you started:
+🎓 BCA Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- HTML
+- CSS
+- JavaScript
+- React
+- Node.js
+- Express.js
+- MongoDB
+- SQL
+- React Native
+- Git & GitHub
+
+### Projects
+- E-Commerce Monorepo App
+- Portfolio Website
+- Movie Ticket Booking System
+- Bus Booking System
+
+### Contact
+- GitHub: https://github.com/harshjadhav7770
