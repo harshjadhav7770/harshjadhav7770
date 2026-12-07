@@ -50,5 +50,5 @@ I'm learning and developing my skills in Full Stack Development and Data Analyti
 
 ### 📫 Connect With Me
 - **GitHub:** https://github.com/harshjadhav7770
-- **LinkedIn:** Add your LinkedIn profile URL here
+- **LinkedIn:** https://www.linkedin.com/in/harsh-jadhav-939a87338/
 
