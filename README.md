@@ -1,26 +1,54 @@
 # Hi, I'm Harsh Jadhav 👋
 
-## Full Stack Web Developer
+### BCA Student | Aspiring Full Stack Developer | Data Analytics Enthusiast
 
-🎓 BCA Student
+I'm a final-year Bachelor of Computer Applications (BCA) student interested in building web applications and working with data.
 
-### Skills
+I'm learning and developing my skills in Full Stack Development and Data Analytics through coursework, hands-on practice, and projects.
+
+### 💻 Technical Skills
+
+**Frontend Development**
 - HTML
 - CSS
 - JavaScript
 - React
+- React Native
+
+**Backend Development**
 - Node.js
 - Express.js
 - MongoDB
-- SQL
-- React Native
-- Git & GitHub
 
-### Projects
+**Data Analytics**
+- SQL
+- Power BI
+- DAX
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+
+### 📊 Areas of Interest
+- Full Stack Web Development
+- Data Analytics
+- Data Visualization
+- Database Management
+
+### 🚀 Projects
 - E-Commerce Monorepo App
 - Portfolio Website
 - Movie Ticket Booking System
 - Bus Booking System
 
-### Contact
-- GitHub: https://github.com/harshjadhav7770
+### 🎯 Current Goals
+- Improving my Full Stack Development skills
+- Strengthening my Data Analytics knowledge
+- Building practical projects
+- Looking for entry-level opportunities and internships
+
+### 📫 Connect With Me
+- **GitHub:** https://github.com/harshjadhav7770
+- **LinkedIn:** Add your LinkedIn profile URL here
+
